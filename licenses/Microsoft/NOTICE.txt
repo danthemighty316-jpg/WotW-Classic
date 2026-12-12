@@ -1,0 +1,16 @@
+Microsoft runtime components
+
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+The importer includes the unmodified VCRUNTIME140.dll 14.32.31332.0 supplied
+with the official CPython 3.10.6 Windows binary distribution. Its original
+notices remain intact. The exact CPython Windows Additional Conditions are
+included in CPython-3.10.6-crtlicense.txt and apply to this Microsoft code.
+Use and further distribution must preserve those conditions. No Microsoft
+endorsement is implied. These components are for Microsoft platforms only.
+
+Windows 10/11 supplies the Universal CRT and API-set contracts. Local copies
+of UCRTBASE.dll and api-ms-win-*.dll are not included in this release.
+https://learn.microsoft.com/en-us/cpp/windows/universal-crt-deployment
+
+Python's own terms and other bundled libraries retain their separate licences.

@@ -1,0 +1,8 @@
+#Binaries are attached only as audited release assets, never source/history.
+*.zip
+*.exe
+*.dll
+*.pdb
+*.mdb
+*.py
+*.cs

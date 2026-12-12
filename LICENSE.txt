@@ -1,0 +1,23 @@
+WotW Classic Restoration — compiled distribution
+
+You may download and run the compiled restoration with compatible original
+game resources that you are entitled to use. The implementation and research
+are not released under an open-source licence. This permission does not grant
+access to or redistribution rights in the private implementation or research.
+For other permissions, contact the project maintainer through the repository.
+
+Original retail game resources are excluded. No rights in original game names,
+artwork, music, voices, films or other retail content are granted here.
+
+Third-party components remain governed by their own licences, including any
+permissions and source-offer obligations they independently provide. See
+THIRD_PARTY_NOTICES.md and licenses/. These terms do not restrict rights granted
+by those third-party licences. Preserve all applicable notices and restrictions.
+The included CPython Windows Additional Conditions apply to Microsoft's component;
+it is for Microsoft platforms only and must not be represented as endorsed by
+Microsoft or used in malicious, deceptive or unlawful programs. Do not alter
+Microsoft copyright, trademark or patent notices.
+
+The restoration is provided as available, without a promise of uninterrupted
+or error-free operation. Keep backups of your original sources and saves.
+This statement does not exclude rights that cannot be excluded under applicable law.
