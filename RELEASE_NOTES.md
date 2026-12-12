@@ -1,6 +1,6 @@
 # Classic 1.0.0 release notes
 
-Initial compiled Windows single-player distribution of WotW Classic Restoration. Publication remains subject to the final package gates; the authoritative release identity is the versioned GitHub release and its checksums.
+Initial compiled Windows single-player distribution of WotW Classic Restoration. The authoritative package identity is the versioned GitHub release and its checksums.
 
 - English, Italian, Spanish, German and French original editions, with Human and Martian play.
 - Content-authenticated import from compatible original discs, BIN/CUE, ISO, extracted folders and supplementary original sources.
@@ -10,6 +10,6 @@ Initial compiled Windows single-player distribution of WotW Classic Restoration.
 
 The preceding five-edition/two-faction production matrix qualified New Game, progression, save, normal exit and fresh reload. Later fixes have focused source-backed tests and owner acceptance; exact per-build evidence is retained privately. This is not a claim that every interaction or original-save revision has been exhaustively tested. Final published checksums identify the actual package.
 
-Known limits:Windows x64 host required; physical-drive hardware and a separate clean-Windows 10 installation are not independently certified; the current importer retains a 50 GiB free-space safeguard. Classic multiplayer and Enhanced features are excluded. Minimum hardware and a universal crash-free guarantee are not claimed. See README for the retained historical native-crash uncertainty and reporting instructions.
+Known limits: Windows x64 host required; physical-drive hardware and a separate clean-Windows 10 installation are not independently certified; the current importer retains a 50 GiB free-space safeguard. Classic multiplayer and Enhanced features are excluded. Minimum hardware and a universal crash-free guarantee are not claimed. See README for the retained historical native-crash uncertainty and reporting instructions.
 
 Original retail media and soundtrack are not included. This repository contains distribution documentation and compiled release assets; implementation source and research remain private.

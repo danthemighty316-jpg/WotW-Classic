@@ -1,6 +1,6 @@
 # WotW Classic Restoration
 
-**Release qualification is in progress. No compiled release has been published yet.** This repository is reserved for distribution documentation and audited compiled release assets.
+**Classic 1.0.0 for Windows.** This repository contains distribution documentation; audited compiled packages are supplied as versioned release assets.
 
 A Windows restoration of Jeff Wayne's *The War of the Worlds* (1998), preserving its original single-player rules, campaigns, interface, artwork and faction-specific sound through resources imported from your own retail copy.
 
@@ -10,7 +10,7 @@ Classic follows the original game. Enhanced changes and multiplayer are not incl
 
 Get the complete Windows ZIP from [Releases](https://github.com/danthemighty316-jpg/WotW-Classic/releases). Check its SHA-256 against the accompanying `SHA256SUMS.txt`, then extract the entire ZIP to a writable folder. Keep `WotWClassic.exe`, `Game` and `_internal` together.
 
-- **Windows:** 64-bit Windows 10 or11 on an Intel/AMD x64 PC. The game Player is 32-bit; the importer/launcher is 64-bit. Qualification was performed on Windows 11; a separate clean-Windows 10 certification has not been performed.
+- **Windows:** 64-bit Windows 10 or 11 on an Intel/AMD x64 PC. The game Player is 32-bit; the importer/launcher is 64-bit. Qualification was performed on Windows 11; a separate clean-Windows 10 certification has not been performed.
 - **Graphics/audio:** Direct3D 11-capable graphics and a working Windows audio device. Minimum hardware specifications have not been independently established.
 - **Storage:** Allow about 6 GiB per installed edition, in addition to your original sources. The current importer requires at least 57.5 GiB free on the destination volume before starting: its bounded 7.5 GiB installation reserve retains a 50 GiB free-space safeguard. That safeguard does not occupy space or run a full verification on every game launch.
 - **Original content:** Compatible Human and Martian retail resources from the same supported edition, including the original CD-audio tracks.
@@ -51,8 +51,8 @@ Installation is a one-time operation for each edition. The two factions share th
 
 User files are separate from installed game resources:
 
-- Settings and installation registrations:`%LOCALAPPDATA%\WotWClassic`
-- Campaign saves:`%LOCALAPPDATA%\WotWClassic\Campaign\SaveGame`
+- Settings and installation registrations: `%LOCALAPPDATA%\WotWClassic`
+- Campaign saves: `%LOCALAPPDATA%\WotWClassic\Campaign\SaveGame`
 
 Original-format saving is preserved. Back up saves before copying or moving them. Original English x86 Human and Martian saves have been qualified through ordinary Load, continued gameplay, saving and fresh-process reload. This is not certification of every patched, modified or international save revision.
 
@@ -62,10 +62,10 @@ Do not modify the sealed installation's resources or catalogue. Keep saves/setti
 
 ## Troubleshooting and limitations
 
-- **Missing edition/resource/audio:**Check that both faction sources are compatible. Add the missing authentic original source and select a fresh destination for a retry. Preserve successful installations and existing saves.
-- **Insufficient space:**The current importer retains the 50 GiB free-space safeguard described above. Clear unrelated space or choose another volume; do not delete your only original sources.
-- **Unrecognized save:**Keep its original untouched. Unsupported/corrupt versions must not be forced through the reader.
-- **Startup or interaction failure:**Record the exact message and reproduction steps. Windows Player logs are normally in `%USERPROFILE%\AppData\LocalLow\WotW Classic\War of the Worlds Classic\Player.log`.
+- **Missing edition/resource/audio:** Check that both faction sources are compatible. Add the missing authentic original source and select a fresh destination for a retry. Preserve successful installations and existing saves.
+- **Insufficient space:** The current importer retains the 50 GiB free-space safeguard described above. Clear unrelated space or choose another volume; do not delete your only original sources.
+- **Unrecognized save:** Keep its original untouched. Unsupported/corrupt versions must not be forced through the reader.
+- **Startup or interaction failure:** Record the exact message and reproduction steps. Windows Player logs are normally in `%USERPROFILE%\AppData\LocalLow\WotW Classic\War of the Worlds Classic\Player.log`.
 - This initial release supports single-player Windows play. Classic multiplayer, Linux/macOS/ARM-native builds and Enhanced features are not included. The binaries are unsigned; code-signing certification is not claimed.
 - A historical native crash during an Information-panel test had no isolated proven cause. Subsequent repairs and owner interaction tests passed; universal crash-free operation is not claimed. Report reproducible failures with edition, faction and steps.
 
